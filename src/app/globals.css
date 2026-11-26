@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-brand-50: #fef5f2;
-  --color-brand-100: #fce4de;
-  --color-brand-200: #f9c7bc;
-  --color-brand-300: #f2a08e;
-  --color-brand-400: #e87a6a;
-  --color-brand-500: #d9576a;
-  --color-brand-600: #c24458;
-  --color-brand-700: #a33548;
-  --color-brand-800: #872b3c;
-  --color-brand-900: #6e2333;
+  /* 겨울 시즌 brand 색상 (봄·여름 핑크 계열은 커밋 d689ef1 참고) */
+  --color-brand-50: #f1f6fb;
+  --color-brand-100: #dde9f4;
+  --color-brand-200: #bdd5ea;
+  --color-brand-300: #91b8da;
+  --color-brand-400: #6497c4;
+  --color-brand-500: #437bad;
+  --color-brand-600: #336393;
+  --color-brand-700: #2b5077;
+  --color-brand-800: #264463;
+  --color-brand-900: #223a54;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: var(--primary);

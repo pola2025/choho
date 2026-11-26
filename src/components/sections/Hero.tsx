@@ -3,12 +3,13 @@
 import { useState, useEffect } from "react";
 import { WeatherBadge } from "./WeatherBadge";
 
+// 겨울 시즌 (여름 사진: /images/summer/webp/dsc05705·05685·05689·05704·05683)
 const heroImages = [
-  "/images/summer/webp/dsc05705.webp",
-  "/images/summer/webp/dsc05685.webp",
-  "/images/summer/webp/dsc05689.webp",
-  "/images/summer/webp/dsc05704.webp",
-  "/images/summer/webp/dsc05683.webp",
+  "https://pub-a9d6e869ce90467d9e8967240133a847.r2.dev/hero/dsc08362.webp",
+  "https://pub-a9d6e869ce90467d9e8967240133a847.r2.dev/hero/dsc08370.webp",
+  "https://pub-a9d6e869ce90467d9e8967240133a847.r2.dev/hero/dsc08371.webp",
+  "https://pub-a9d6e869ce90467d9e8967240133a847.r2.dev/hero/dsc08373.webp",
+  "https://pub-a9d6e869ce90467d9e8967240133a847.r2.dev/hero/dsc08376.webp",
 ];
 
 export function Hero() {

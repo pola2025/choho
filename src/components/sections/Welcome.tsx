@@ -1,7 +1,7 @@
 import { TreePine, Clock, Flower2, PawPrint, Leaf } from "lucide-react";
 
-// YouTube 영상 ID
-const YOUTUBE_VIDEO_ID = "XcY-rWWkkBc";
+// YouTube 영상 ID (겨울: 눈 내리는 초호펜션 / 봄·여름: XcY-rWWkkBc)
+const YOUTUBE_VIDEO_ID = "j5gMc3QxURA";
 
 const features = [
   {

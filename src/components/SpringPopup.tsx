@@ -3,18 +3,19 @@
 import { useState, useEffect, useCallback } from "react";
 import { X, ChevronLeft, ChevronRight, Phone } from "lucide-react";
 
-function CherryBlossoms() {
-  const [petals, setPetals] = useState<
+/* 겨울 시즌: 눈송이 (봄에는 벚꽃잎 — 커밋 d689ef1) */
+function Snowfall() {
+  const [flakes, setFlakes] = useState<
     { id: number; size: number; left: number; duration: number; delay: number }[]
   >([]);
 
   useEffect(() => {
-    setPetals(
-      Array.from({ length: 15 }, (_, i) => ({
+    setFlakes(
+      Array.from({ length: 24 }, (_, i) => ({
         id: i,
-        size: Math.random() * 8 + 5,
+        size: Math.random() * 5 + 3,
         left: Math.random() * 100,
-        duration: Math.random() * 5 + 5,
+        duration: Math.random() * 6 + 7,
         delay: Math.random() * 10,
       }))
     );
@@ -22,20 +23,17 @@ function CherryBlossoms() {
 
   return (
     <div className="fixed inset-0 pointer-events-none overflow-hidden z-[51]">
-      {petals.map((p) => (
+      {flakes.map((f) => (
         <div
-          key={p.id}
-          className="absolute"
+          key={f.id}
+          className="absolute rounded-full bg-white"
           style={{
-            width: p.size,
-            height: p.size,
-            left: `${p.left}%`,
+            width: f.size,
+            height: f.size,
+            left: `${f.left}%`,
             top: -10,
-            background:
-              "radial-gradient(ellipse at 30% 30%, rgba(232,191,174,0.7), rgba(210,150,122,0.4))",
-            borderRadius: "50% 0 50% 50%",
-            animation: `petal-fall ${p.duration}s linear ${p.delay}s infinite`,
-            pointerEvents: "none",
+            boxShadow: "0 0 6px rgba(255,255,255,0.8)",
+            animation: `petal-fall ${f.duration}s linear ${f.delay}s infinite`,
           }}
         />
       ))}
@@ -128,10 +126,10 @@ function CoffeeCard() {
 
         <div className="bg-brand-50 rounded-xl p-4 md:p-5 text-center mb-3 md:mb-4 border border-brand-100 relative overflow-hidden">
           <div className="absolute top-1 right-2 md:top-2 md:right-3 text-brand-200 text-xl md:text-2xl opacity-80">
-            &#10047;
+            &#10053;
           </div>
           <div className="absolute bottom-2 left-2 md:bottom-3 md:left-3 text-brand-200 text-base md:text-lg opacity-40">
-            &#10047;
+            &#10053;
           </div>
           <p className="text-stone-500 text-xs md:text-sm mb-1.5">객실 이용 고객</p>
           <p className="text-stone-800 font-bold text-base md:text-lg font-serif mb-2">
@@ -486,7 +484,7 @@ export function SpringPopup() {
 
   return (
     <div className="fixed inset-0 z-50 flex items-start xl:items-center justify-center bg-black/70 backdrop-blur-sm overflow-y-auto">
-      <CherryBlossoms />
+      <Snowfall />
 
       {/* Close */}
       <button
