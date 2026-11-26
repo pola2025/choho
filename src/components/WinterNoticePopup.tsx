@@ -5,7 +5,8 @@ import { X, Snowflake, Phone } from "lucide-react";
 
 /**
  * 겨울철 이용 안내 팝업 (z-90 = 홈 팝업 최상단, 단체 소음 안내 z-70보다 앞).
- * 1순위 공지: 동파 예방 조치로 객실에서 물 흐르는 소리가 날 수 있음.
+ * 1순위 공지: 동파 예방 물소리 + 마을 썰매장 조설기 소리.
+ * 바베큐: Forest 계열과 호수뷰는 장소가 달라 객실별로 나눠 적는다.
  * 문구 원본: 2025-26 겨울 CombinedWinterPopup의 WinterNoticeCard.
  */
 export function WinterNoticePopup() {
@@ -61,13 +62,22 @@ export function WinterNoticePopup() {
                 1
               </span>
               <div>
-                <h3 className="font-bold text-brand-800 text-base mb-1 break-keep">
-                  동파 예방을 위한 물소리 발생
+                <h3 className="font-bold text-brand-800 text-base mb-1.5 break-keep">
+                  겨울철 소음 안내
                 </h3>
-                <p className="text-sm text-brand-700 leading-relaxed break-keep">
-                  겨울철 수도배관 동파를 예방하는 조치로 객실에서 물 흐르는 소리가 날 수 있습니다.
-                  고장이 아니니 양해 부탁드립니다.
-                </p>
+                <div className="space-y-2 text-sm text-brand-700 leading-relaxed break-keep">
+                  <p>
+                    <span className="block font-semibold text-brand-800">동파 예방 물소리</span>
+                    겨울철 수도배관 동파를 예방하는 조치로 객실에서 물 흐르는 소리가 날 수 있습니다.
+                    고장이 아니니 안심하셔도 됩니다.
+                  </p>
+                  <p>
+                    <span className="block font-semibold text-brand-800">썰매장 조설기 소리</span>
+                    마을 썰매장에서 인공눈을 만드는 조설기를 돌리면 그 소리가 골짜기를 따라 객실까지
+                    들릴 수 있습니다.
+                  </p>
+                  <p>양해 부탁드립니다.</p>
+                </div>
               </div>
             </div>
           </div>
@@ -80,11 +90,22 @@ export function WinterNoticePopup() {
                 </span>
                 <div>
                   <h3 className="font-semibold text-stone-800 text-sm break-keep">
-                    영하권 한파에는 테라스 그릴 사용 불가
+                    겨울철 바베큐 안내
                   </h3>
-                  <p className="text-xs text-stone-600 leading-relaxed mt-0.5 break-keep">
-                    버너그릴은 한파에 착화가 되지 않습니다. 한파에는 별도로 안내해 드립니다.
-                  </p>
+                  <div className="space-y-1.5 text-xs text-stone-600 leading-relaxed mt-0.5 break-keep">
+                    <p>
+                      <span className="block font-semibold text-stone-700">
+                        Forest / Forest Mini 객실
+                      </span>
+                      숯불 바베큐는 객실 바로 아래 지정 장소에서 이용해 주세요. 가스버너는 영하권이
+                      아닐 때는 테라스에서 쓸 수 있습니다. 영하권에는 테라스에서 불이 붙지 않으니
+                      몽고텐트에서 이용해 주세요.
+                    </p>
+                    <p>
+                      <span className="block font-semibold text-stone-700">호수뷰 객실</span>
+                      숯불 바베큐는 객실 바로 앞 지정 장소에서 이용해 주세요.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
